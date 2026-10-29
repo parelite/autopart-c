@@ -1,0 +1,23 @@
+# Build output
+/build/
+/out/
+CMakeUserPresets.json
+compile_commands.json
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# Local captures and logs
+/artifacts/
+*.log
+
+# Secrets
+.env
+
+# Editors
+.vs/
+.vscode/
+.idea/
+.cache/

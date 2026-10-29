@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/">
+    <file>style/autopart.qss</file>
+    <file>style/down-arrow.png</file>
+    <file>style/down-arrow@2x.png</file>
+  </qresource>
+</RCC>
